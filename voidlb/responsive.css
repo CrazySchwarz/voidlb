@@ -1,0 +1,283 @@
+@media (max-width: 818px) {
+
+    body {
+        background-color: #131313;
+        font-family: 'Outfit', sans-serif;
+        margin: 0;
+        position: relative;
+        min-height: 100vh;
+        /* Samsung tarayıcıları için hardware acceleration */
+        -webkit-transform: translateZ(0);
+        transform: translateZ(0);
+        -webkit-backface-visibility: hidden;
+        backface-visibility: hidden;
+        -webkit-perspective: 1000;
+        perspective: 1000;
+    }
+
+    body::before {
+        content: "";
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-image: url("back.png");
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: center;
+        opacity: 0.75;
+        z-index: -1;
+        /* Samsung tarayıcıları için performans iyileştirmeleri */
+        -webkit-backface-visibility: hidden;
+        backface-visibility: hidden;
+        -webkit-transform: translate3d(0, 0, 0);
+        transform: translate3d(0, 0, 0);
+        will-change: transform;
+        /* Gradient overlay ile opacity sorunlarını azalt */
+        background-blend-mode: overlay;
+    }
+
+    .container {
+        position: relative;
+        margin-left: 0px;
+        /* dıştan soldan boşluk */
+        margin-right: 0px;
+        /* dıştan sağdan boşluk */
+        border: #fff 0px solid;
+        height: 2000px;
+    }
+
+    .logo {
+        position: absolute;
+        left: 25px;
+        top: 25px;
+        border: #ffffff44 2px solid;
+        border-radius: 6px;
+        padding: 6px;
+        /* kenarlık ile resim arasında boşluk */
+        height: 75px;
+    }
+
+    .logo-text {
+        color: white;
+        position: absolute;
+        left: 130px;
+        top: 30px;
+        font-size: 24px;
+        font-weight: bold;
+        opacity: 0.65;
+    }
+
+    .raw {
+        position: absolute;
+        left: 50%;
+        top: 265px;
+        transform: translate(-50%, -50%);
+    }
+
+    .leaderboardtext {
+        position: absolute;
+        left: 50%;
+        top: 400px;
+        transform: translate(-50%, -50%);
+        font-size: 55px;
+        font-weight: bold;
+        opacity: 0.85;
+
+        /* Shine efekti */
+        background: linear-gradient(to right, yellow 0, #ffffff 10%, yellow 20%);
+        background-size: 200px;
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        animation: shine 12s infinite linear;
+    }
+
+    /* Düzeltilmiş animasyon */
+    @keyframes shine {
+        0% {
+            background-position: -200px;
+        }
+
+        100% {
+            background-position: 200px;
+        }
+    }
+
+    .moneys {
+        display: none;
+    }
+
+    .leaderboardprize {
+        position: absolute;
+        left: 50%;
+        top: 275px;
+        transform: translate(-50%, -50%);
+        font-size: 100px;
+        font-weight: bold;
+        opacity: 1;
+
+        /* Shine efekti */
+        background: linear-gradient(to right, #3af875 0, #ffffff 10%, #3af875 20%);
+        background-size: 200px;
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        animation: shine 3s infinite linear;
+    }
+
+    .rewardinfo {
+        position: absolute;
+        color: white;
+        font-family: 'Outfit', sans-serif;
+        font-size: 10px;
+        top: 485px;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        opacity: 0.35;
+    }
+
+    .bottomlbthing {}
+
+
+}
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 518px) {
+
+    body {
+        background-color: #131313;
+        font-family: 'Outfit', sans-serif;
+        margin: 0;
+        position: relative;
+        min-height: 100vh;
+        /* Samsung tarayıcıları için hardware acceleration */
+        -webkit-transform: translateZ(0);
+        transform: translateZ(0);
+        -webkit-backface-visibility: hidden;
+        backface-visibility: hidden;
+        -webkit-perspective: 1000;
+        perspective: 1000;
+    }
+
+    body::before {
+        content: "";
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+
+    }
+
+
+    .container {
+        position: relative;
+        margin-left: 0px;
+        /* dıştan soldan boşluk */
+        margin-right: 0px;
+        /* dıştan sağdan boşluk */
+        border: #fff 0px solid;
+        height: 2000px;
+    }
+
+    .logo {
+        position: absolute;
+        left: 25px;
+        top: 25px;
+        border: #ffffff44 2px solid;
+        border-radius: 6px;
+        padding: 6px;
+        /* kenarlık ile resim arasında boşluk */
+        height: 50px;
+    }
+
+    .logo-text {
+        color: white;
+        position: absolute;
+        left: 105px;
+        top: 25px;
+        font-size: 20px;
+        font-weight: bold;
+        opacity: 0.65;
+    }
+
+    .raw {
+        position: absolute;
+        left: 50%;
+        top: 335px;
+        transform: translate(-50%, -50%);
+        height: 30px;
+    }
+
+    .leaderboardtext {
+        position: absolute;
+        left: 50%;
+        top: 400px;
+        transform: translate(-50%, -50%);
+        font-size: 35px;
+        font-weight: bold;
+        opacity: 0.85;
+
+        /* Shine efekti */
+        background: linear-gradient(to right, yellow 0, #ffffff 10%, yellow 20%);
+        background-size: 200px;
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        animation: shine 12s infinite linear;
+    }
+
+    /* Düzeltilmiş animasyon */
+    @keyframes shine {
+        0% {
+            background-position: -200px;
+        }
+
+        100% {
+            background-position: 200px;
+        }
+    }
+
+    .moneys {
+        display: none;
+    }
+
+    .leaderboardprize {
+        position: absolute;
+        left: 50%;
+        top: 325px;
+        transform: translate(-50%, -50%);
+        font-size: 60px;
+        font-weight: bold;
+        opacity: 1;
+
+        /* Shine efekti */
+        background: linear-gradient(to right, #3af875 0, #ffffff 10%, #3af875 20%);
+        background-size: 200px;
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        animation: shine 3s infinite linear;
+    }
+
+    .rewardinfo {
+        position: absolute;
+        color: white;
+        font-family: 'Outfit', sans-serif;
+        font-size: 7px;
+        top: 455px;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        opacity: 0.85;
+    }
+
+    .bottomlbthing {}
+
+
+}

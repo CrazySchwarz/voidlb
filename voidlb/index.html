@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="HandheldFriendly" content="true">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mafia Leaderboard</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="responsive.css">
+  <link rel="stylesheet" href="discontainer.css">
+  <link rel="stylesheet" href="responsivetwo.css">
+  <link rel="stylesheet" href="bottomthings.css">
+  <link rel="stylesheet" href="othertenwinners.css">
+</head>
+<script src="test.js"></script>
+
+<body>
+  <div class="clouds"></div>
+  <div class="stars"></div>
+  <div class="coin-deco-1"></div>
+  <div class="coin-deco-2"></div>
+  <div class="coin-deco-3"></div>
+  <div class="coin-deco-4"></div>
+  <div class="container" id="container">
+    <img src="mafiajax.webp" alt="logo" class="logo">
+    <img src="raw365logo.png" alt="raw" class="raw">
+    <p class="logo-text" id="logo-text">Void</p>
+    <img src="dbcoin.svg" alt="coin" class="coin-icon" id="coin-icon">
+    <p class="leaderboardprize" id="leaderboardprize">500,000.00</p>
+    <p class="leaderboardtext" id="leaderboardtext">LEADERBOARD</p>
+    <img src="moneys.png" id="moneys" alt="money" class="moneys">
+    <p class="rewardinfo" id="rewardinfo">All Prizes Will be paid with DICEBLOX COINS</p>
+
+
+    <div class="discontainer" id="discontainer">
+      <p class="leaderboardwinnerstext" id="leaderboardwinnerstext">N/A</p>
+      <script>
+        function startCountdown() {
+          // Target date: September 5, 2025 00:00:00
+          const targetDate = new Date("2025-09-05T00:00:00").getTime();
+
+          const timer = setInterval(() => {
+            const now = new Date().getTime();
+            const distance = targetDate - now;
+
+            if (distance <= 0) {
+              clearInterval(timer);
+              document.getElementById("leaderboardwinnerstext").innerText = "Time is up!";
+              return;
+            }
+
+            const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+            document.getElementById("leaderboardwinnerstext").innerText =
+              `${days}d ${hours}h ${minutes}m ${seconds}s`;
+          }, 1000);
+        }
+
+        startCountdown();
+      </script>
+
+      <div class="playerone" id="playerone">
+        <img src="crown.png" alt="crown" class="crown">
+        <img
+          src="https://ui-avatars.com/api/?bold=true&name=Wok&color=4a5e70&background=26394a&format=png&font-size=0.36&length=3&uppercase=false"
+          alt="classicprofile" class="classicpfp">
+        <img src="1st.png" alt="badgeone" class="badgeone">
+        <p class="playeronename" id="playeronename">Wok</p>
+        <p class="playeronewagers" id="playeronewagers">105,860.22</p>
+        <p class="playeroneprize" id="playeroneprize">75,000.00</p>
+      </div>
+
+
+
+      <div class="playertwo" id="playertwo">
+        <img src="https://cdn.discordapp.com/avatars/1301884031406706769/7f0e84a9c8f2dcb6a66dd2919d63b62e.png"
+          alt="classicprofile" class="classicpfp">
+        <img src="2nd.png" alt="badgetwo" class="badgetwo">
+        <p class="playertwoname" id="playertwoname">phantom02</p>
+        <p class="playertwowagers" id="playertwowagers">68,489.82</p>
+        <p class="playertwoprize" id="playertwoprize">25,000.00</p>
+      </div>
+
+
+
+      <div class="playerthree" id="playerthree">
+        <img
+          src="https://ui-avatars.com/api/?bold=true&name=Asi&color=4a5e70&background=26394a&format=png&font-size=0.36&length=3&uppercase=false"
+          alt="classicprofile" class="classicpfp">
+        <img src="3rd.png" alt="badgethree" class="badgethree">
+        <p class="playerthreename" id="playerthreename">Asipola32</p>
+        <p class="playerthreewagers" id="playerthreewagers">75</p>
+        <p class="playerthreeprize" id="playerthreeprize">10,000.00</p>
+      </div>
+    </div>
+
+    <div class="bottomthingsmaincontainer" id="bottomthingsmaincontainer">
+      <p class="username" id="username">Username</p>
+      <p class="userWager" id="userWager">Wager</p>
+      <p class="userReward" id="userReward">Reward</p>
+    </div>
+
+    <div class="othertenwinners" id="othertenwinners">
+      <div class="winner" id="winner1">
+        <p class="username" id="username1">Redneck</p>
+        <p class="userWager" id="userWager1">56.00</p>
+        <p class="userReward" id="userReward1">18,500.00</p>
+      </div>
+      <div class="winner" id="winner2">
+        <p class="username" id="username2">nako</p>
+        <p class="userWager" id="userWager2">0 </p>
+        <p class="userReward" id="userReward2">13,500.00</p>
+      </div>
+      <div class="winner" id="winner3">
+        <p class="username" id="username3">angelxx15</p>
+        <p class="userWager" id="userWager3">0</p>
+        <p class="userReward" id="userReward3">5,000.00</p>
+      </div>
+      <div class="winner" id="winner4">
+        <p class="username" id="username4">nateypotaty</p>
+        <p class="userWager" id="userWager4">0</p>
+        <p class="userReward" id="userReward4">2,500.00</p>
+      </div>
+      <div class="winner" id="winner5">
+        <p class="username" id="username5">Fvsoq</p>
+        <p class="userWager" id="userWager5">0</p>
+        <p class="userReward" id="userReward5">2,500.00</p>
+      </div>
+      <div class="winner" id="winner6">
+        <p class="username" id="username6">anonytbone</p>
+        <p class="userWager" id="userWager6">0</p>
+        <p class="userReward" id="userReward6">2,500.00</p>
+      </div>
+      <div class="winner" id="winner7">
+        <p class="username" id="username7">mebad</p>
+        <p class="userWager" id="userWager7">0</p>
+        <p class="userReward" id="userReward7">2,500.00</p>
+      </div>
+      <div class="winner" id="winner8">
+        <p class="username" id="username8">Alffan</p>
+        <p class="userWager" id="userWager8">0</p>
+        <p class="userReward" id="userReward8">1,000.00</p>
+      </div>
+      <div class="winner" id="winner9">
+        <p class="username" id="username9">PrimaryRaw</p>
+        <p class="userWager" id="userWager9">0</p>
+        <p class="userReward" id="userReward9">1,000.00</p>
+      </div>
+      <div class="winner" id="winner10">
+        <p class="username" id="username10">NxtNiko</p>
+        <p class="userWager" id="userWager10">0</p>
+        <p class="userReward" id="userReward10">1,000.00</p>
+      </div>
+    </div>
+
+
+    <!--Dış container-->
+  </div>
+  <script>
+    function formatNumber(n) {
+      try { return Number(n).toLocaleString('en-US', { maximumFractionDigits: 2 }); }
+      catch { return String(n); }
+    }
+
+    async function loadLeaderboard() {
+      try {
+        const res = await fetch("/leaderboard", { method: "POST" });
+        if (!res.ok) {
+          console.error("Backend hata:", res.status);
+          return;
+        }
+        const data = await res.json();
+        // API'den dönen verinin formatı: array veya {data: array} olabilir, kontrol et
+        let leaderboard = Array.isArray(data) ? data : (Array.isArray(data.data) ? data.data : []);
+        // En büyük wager'a göre sırala
+        leaderboard.sort((a, b) => (b.wager || 0) - (a.wager || 0));
+        // İlk 10 kişiyi winner1-10 ve userWager1-10'a yaz
+        for (let i = 1; i <= 10; i++) {
+          const winnerDiv = document.getElementById(`winner${i}`);
+          const usernameEl = document.getElementById(`username${i}`);
+          const wagerEl = document.getElementById(`userWager${i}`);
+          if (!winnerDiv || !usernameEl || !wagerEl) continue;
+          const row = leaderboard[i - 1];
+          if (row) {
+            usernameEl.textContent = row.username || "Anonim";
+            wagerEl.textContent = formatNumber(row.wager || 0);
+          } else {
+            usernameEl.textContent = "-";
+            wagerEl.textContent = "0";
+          }
+        }
+      } catch (err) {
+        console.error("loadLeaderboard hata:", err);
+      }
+    }
+
+    document.addEventListener("DOMContentLoaded", () => {
+      loadLeaderboard();
+      setInterval(loadLeaderboard, 50000); // 50 saniyede bir güncelle
+    });
+  </script>
+
+</body>
+
+</html>

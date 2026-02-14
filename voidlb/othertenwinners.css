@@ -1,0 +1,80 @@
+.othertenwinners {
+    position: absolute;
+    width: clamp(300px, 90%, 1000px);
+    left: 50%;
+    top: 1370px;
+    transform: translateX(-50%);
+    z-index: 10;
+    border-bottom-left-radius: 15px;
+    border-bottom-right-radius: 15px;
+    background-color: rgba(31, 29, 52, 0.322);
+    border: rgba(255, 255, 255, 0.11) 1px solid;
+    box-sizing: border-box;
+
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    /* winnerlar arası boşluk */
+    padding: 10px 15px;
+}
+
+.winner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 15px;
+    background-color: rgba(31, 29, 52, 0.9);
+    /* hafif şeffaf, daha hoş görünür */
+    border-radius: 15px;
+    /* yuvarlak köşeler */
+    box-sizing: border-box;
+}
+
+.username,
+.userWager,
+.userReward {
+    position: static;
+    /* absolute kaldırıldı */
+    font-size: 15px;
+    font-weight: bold;
+    color: lightgray;
+    margin: 0;
+}
+
+.username {
+    flex: 1;
+    text-align: left;
+}
+
+.userWager {
+    flex: 0 0 120px;
+    text-align: center;
+}
+
+.userReward {
+    flex: 0 0 120px;
+    text-align: right;
+}
+
+@media (max-width: 980px) {
+    .othertenwinners {
+        position: absolute;
+        width: clamp(300px, 90%, 1000px);
+        left: 50%;
+        top: 2020px;
+        transform: translateX(-50%);
+        z-index: 10;
+        border-bottom-left-radius: 15px;
+        border-bottom-right-radius: 15px;
+        background-color: rgba(31, 29, 52, 0.322);
+        border: rgba(255, 255, 255, 0.11) 1px solid;
+        box-sizing: border-box;
+
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        /* winnerlar arası boşluk */
+        padding: 10px 15px;
+    }
+
+}
